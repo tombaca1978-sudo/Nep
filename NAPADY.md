@@ -100,6 +100,37 @@ Krátká "páteční porada" (10 min), kterou aplikace připraví:
   neuvádíme dětem vymyšlené výroky.
 - Příběhy by mohly časem psát i děti (o sobě jako o "firmě").
 
+### Dotažení dohody do konce (vychází z postřehu z 2. 12.)
+Dohoda řečená nahlas se v hlavě rychle rozpustí. Většinou to není zlá vůle,
+ale slabá "mechanika dohody":
+
+| Co chybělo | Co s tím |
+|---|---|
+| **Nebylo jasné, čí to je** (dvě děti = „to udělá ten druhý“) | Každá dohoda má **jednoho jmenovaného vlastníka** a případně zástupce. |
+| **„Perfektně uklidit“ je mlhavé** | Konkrétní **kontrolní seznam** (dřez prázdný, myčka naložená, linka a stůl utřené, podlaha). Odškrtávají si ho samy. |
+| **Žádný termín** | „Do kdy?“ vždy součástí dohody (třeba „než se vrátíme“, nebo 21:00). |
+| **Maličkost se snadno zapomene** (světýlka) | Připojit ji ke **spouštěči**: „až dojíš → …“, „když se setmí → …“. Pomůže i připomínka z aplikace, ne od rodiče. |
+| **Nikdo se nezavázal** | **Ruka na to:** dítě v aplikaci klepne „Beru“ a zopakuje vlastními slovy, co slíbilo. |
+| **Rodič nebyl doma, nebylo vidět** | Dítě po splnění klepne „Hotovo“ a pošle **fotku** (kuchyň, svítící zahrada). Rodič to uvidí z kina a může odpovědět palcem nahoru. |
+| **Žádná zpětná vazba** | Na splnění vždy rychlá, konkrétní reakce („světýlka vypadají skvěle 🎄“). Chybějící reakce bez výčitek se zapíše jen jako „nedotaženo“. |
+
+**Důvěra jako měna („index spolehlivosti“):**
+- Kdo dotahuje dohody, získává **důvěru** a s ní víc svobody: větší a lépe
+  placené zakázky, pozdější večerka, samostatné večery doma, vlastní rozpočet.
+- Nedotažená dohoda **není trest**, jen se důvěra neposouvá výš. Žádné
+  vyčítání, žádné odečítání peněz. Cíl je, aby chtěly být spolehlivé samy.
+- Stejné pravidlo pro rodiče 🙂: když rodič něco slíbí a nedotáhne, klesne
+  mu index taky. Děti pak neberou systém jako nástroj proti nim.
+
+**Společná „retrospektiva“ na páteční poradě:**
+- Když se něco nepovedlo, **nejdřív se zeptat, ne soudit:** „Co nám v tom
+  zabránilo?“ (zapomněli jsme, nebylo jasné kdo, nechtělo se nám...).
+- Děti samy navrhnou, co změnit v pravidlech. Co vymyslí samy, to víc drží.
+
+**Praktická poznámka:** pro věci, které se prostě nesmí zapomenout a nejsou
+pro výchovu (světýlka), existují zásuvky s časovačem. Ale jako trénink
+spolehlivosti je dobré nechat dětem vždy aspoň jednu malou věc na starosti.
+
 ### Hravost (s mírou)
 - Odznaky za **dovednosti** (např. "Kuchař", "Pračka"), ne za pouhé přihlášení.
 - Série ("streak") opatrně – kdo ji přeruší, nesmí se cítit potrestán
@@ -129,4 +160,8 @@ Krátká "páteční porada" (10 min), kterou aplikace připraví:
 
 <!-- Přidávej libovolně: datum, myšlenka, případně co dítě řeklo. -->
 
-- _(zatím prázdné)_
+- **2. 12. – Co mě štve:** Byli jsme s Míšou v kině, děti měly uvařenou večeři.
+  Jediné, co měly udělat: po večeři perfektně uklidit kuchyň a na zahradě
+  zapojit vánoční světýlka (stačí strčit kabel do zásuvky). Neudělaly ani jedno.
+  Nejde o samotné věci, ale o to, aby **domluvená věc byla dotažená do konce**.
+  → Rozpracováno v sekci 4 „Dotažení dohody do konce“.
