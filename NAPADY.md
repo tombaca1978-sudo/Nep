@@ -208,6 +208,45 @@ večeří a jednou týdně film).
 týdně u nás jí, co přesně myslíš tím filmem (společný filmový večer, nebo
 vybírá a pouští film pro všechny?).
 
+### Zásoby domácnosti – „co opravdu máme doma“ (nápad z 12. 12.)
+Aplikace ví, co je doma (jídlo i další věci jako toaletní papír, prací prášek,
+kapesníky, mýdlo...). Z toho se sám skládá nákupní seznam a z něj se bere i přidává.
+
+**Jak by to fungovalo:**
+- **Inventář = seznam položek se stavem.** U každé je aktuální množství (nebo
+  jen zelená / žlutá / červená) a **minimum**, pod které se nesmí klesnout.
+- **Dvě akce, které stačí:** „Vzal jsem“ (ubývá) a „Přidal jsem“ (po nákupu).
+  Vše jedním klepnutím, nic se nepíše.
+- **Nákupní seznam se tvoří sám:** co klesne pod minimum, se objeví na seznamu.
+  Kdokoli může přidat ručně i něco navíc.
+- **Dvě „nádrže“** podle dřívějšího nápadu: velký měsíční nákup (Makro) a malé
+  doplňkové nákupy. Aplikace u každé položky ví, kam patří.
+- **Kategorie:** jídlo, mražené, drogerie, hygiena, úklid, domácnost (žárovky,
+  baterie, pytle na odpadky...).
+- **Kdo co bere,** je vidět v historii (bez vyčítání, jen pro přehled a odhad
+  spotřeby: „toaletní papír nám vydrží 3 týdny“).
+- **Z jídelníčku do zásob:** když se naplánuje jídlo, aplikace zkontroluje, jestli
+  jsou suroviny doma. Co chybí, jde na seznam.
+
+**Role pro děti:**
+- **Správce zásob / ředitel nákupu** (rotuje) hlídá, aby inventář odpovídal
+  skutečnosti, a dělá krátkou **kontrolu spíže** jednou týdně (např. v pátek).
+- **Pravidlo „kdo dojí poslední, přidá na seznam“** zůstává. Jeden klik.
+- Kontrola zásob a doplnění po nákupu může být **zakázka s cenou**.
+
+**⚠️ Hlavní riziko: údržba.** Většina aplikací na zásoby umírá, protože je
+otravné všechno evidovat. Proto:
+- **Sledovat jen to podstatné** (30–50 položek, které se opakují a bolí, když
+  dojdou), ne všechno ve spíži.
+- **Žádné přesné gramy.** Stačí „máme / dochází / došlo“ u většiny věcí a čísla
+  jen tam, kde to dává smysl (balíky toaletního papíru).
+- **Co nejméně klepnutí.** Pokud to zabere víc než pár vteřin, nikdo to dělat nebude.
+- Později: čárové kódy, expirace, sdílení přes telefon i nástěnku/tablet v kuchyni.
+
+**Verze 0 bez aplikace:** sdílený seznam v telefonu (např. Poznámky nebo Google
+Keep) se dvěma sloupci „Máme / Dochází“ a papír na lednici pro kontrolu spíže.
+Zkusit měsíc a zjistit, co opravdu stačí.
+
 ### Hravost (s mírou)
 - Odznaky za **dovednosti** (např. "Kuchař", "Pračka"), ne za pouhé přihlášení.
 - Série ("streak") opatrně – kdo ji přeruší, nesmí se cítit potrestán
@@ -232,7 +271,9 @@ vybírá a pouští film pro všechny?).
 
 - **MVP:** jednoduchá webová aplikace (funguje v prohlížeči, dá se přidat na plochu
   telefonu), bez nutnosti instalace.
-- Základ dat: lidé, zakázky, splnění, peněženka/transakce, týdenní shrnutí.
+- Základ dat: lidé, zakázky, splnění, peněženka/transakce, týdenní shrnutí,
+  **položky zásob** (název, kategorie, stav/minimum, kde se nakupuje) a
+  **nákupní seznam**.
 - Role: rodič (správce) a dítě; později "manažer týdne".
 - Verze 0, než něco vyrobíme: týden to zkusit s papírem nebo tabulkou
   a podle toho zjistit, co funguje.
@@ -254,3 +295,7 @@ vybírá a pouští film pro všechny?).
   navíc, a ona bude dodávat přidanou hodnotu: vaření večeří a jednou týdně
   film.
   → Rozpracováno v sekci 4 „Příspěvek do domácnosti – Sári“.
+- **12. 12. – Zásoby doma:** Super nápad mít aplikaci na to, co je doma za jídlo.
+  Vytvoří se seznam a z něj se bude brát i přidávat. Stejně tak i ostatní věci
+  jako toaletní papír atd.
+  → Rozpracováno v sekci 4 „Zásoby domácnosti“.
