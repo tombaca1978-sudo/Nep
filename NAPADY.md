@@ -175,6 +175,39 @@ Základní myšlenka: **domluvit se dopředu, co budeme jíst, a nakupovat chyt�
 - Zkusit nejdřív na **jednom měsíci** bez aplikace (sdílená poznámka v telefonu
   nebo papír na lednici) a podle toho zjistit, co opravdu potřebujeme.
 
+### Příspěvek do domácnosti – Sári (nápad z 12. 12.)
+Sári je naše dcera, bydlí vedle a jí u nás. Nápad: **vyčíslit, kolik to stojí
+navíc, a domluvit, jakou přidanou hodnotu na oplátku dodá** (zatím: vaření
+večeří a jednou týdně film).
+
+**Jak to pojmout, aby to nebyla faktura, ale férová dohoda:**
+- **Transparentnost obou stran.** Čísla jsou na stole pro všechny, žádné
+  „ona nám dluží“. Aplikace jen ukazuje, kolik rodina dává a kolik dostává.
+- **Vyčíslení jednoduše:** měsíční výdaje na jídlo ÷ počet jedlíků (nebo
+  počet jídel) × jídla, která Sári u nás sní. Případně připočíst energie nebo
+  vodu, pokud se využívají. ⚠️ Čísla doplnit z reálných výdajů, žádné odhady.
+- **Přidaná hodnota se nepočítá jen v penězích:** vaření večeře šetří čas
+  rodičům a něco stojí v surovinách; filmový večer je společný čas, který
+  nemá cenu, ale má hodnotu. Obojí může být zapsáno ve „firmě“ jako zakázka.
+- **Dohoda, ne diktát:** Sári nabídne, co chce přispět, a rodina to schválí.
+  Co si navrhne sama, to dotáhne spíš než to, co jí někdo uloží.
+- **Zkušební období** (třeba měsíc) a pak krátké zhodnocení na páteční poradě:
+  funguje to? Je to fér? Co změnit?
+
+**Jak to zapadá do systému:**
+- Vaření večeří = „šéfkuchařka dne“ (viz Jídelníček a nákupy) včetně kontrolního
+  seznamu, kdo prostírá a kdo uklízí.
+- Film jednou týdně = pravidelný **rodinný rituál**, který může být součástí
+  páteční porady nebo jejím zakončením. Rotuje, kdo vybírá film.
+- Sári má v aplikaci stejnou „kartu“ jako ostatní. Platí pro ni stejná pravidla
+  o dotahování dohod i o důvěře.
+- Pokud se osvědčí, může Sári sloužit i jako **vzor pro mladší sourozence**
+  (pokud nějací jsou): „jak funguje dospělý v rodinné firmě“.
+
+**Co ještě upřesnit:** kolik je Sári let, co dnes dělá (škola/práce), kolikrát
+týdně u nás jí, co přesně myslíš tím filmem (společný filmový večer, nebo
+vybírá a pouští film pro všechny?).
+
 ### Hravost (s mírou)
 - Odznaky za **dovednosti** (např. "Kuchař", "Pračka"), ne za pouhé přihlášení.
 - Série ("streak") opatrně – kdo ji přeruší, nesmí se cítit potrestán
@@ -217,3 +250,7 @@ Základní myšlenka: **domluvit se dopředu, co budeme jíst, a nakupovat chyt�
   nákup (Makro; věci, ze kterých se hodně vaří a které vydrží) a mezitím menší
   nákupy na doplnění zbytku.
   → Rozpracováno v sekci 4 „Jídelníček a nákupy“.
+- **12. 12. – Sári (dcera, bydlí vedle, jí u nás):** vyčíslíme, kolik to stojí
+  navíc, a ona bude dodávat přidanou hodnotu: vaření večeří a jednou týdně
+  film.
+  → Rozpracováno v sekci 4 „Příspěvek do domácnosti – Sári“.
