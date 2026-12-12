@@ -131,6 +131,50 @@ ale slabá "mechanika dohody":
 pro výchovu (světýlka), existují zásuvky s časovačem. Ale jako trénink
 spolehlivosti je dobré nechat dětem vždy aspoň jednu malou věc na starosti.
 
+### Jídelníček a nákupy (nápad z 12. 12.)
+Základní myšlenka: **domluvit se dopředu, co budeme jíst, a nakupovat chytře**
+(jednou za měsíc velký nákup, mezitím jen doplnit čerstvé).
+
+**Dva typy nákupů:**
+| Typ | Co | Kdy |
+|---|---|---|
+| **Velký měsíční** (např. Makro) | Trvanlivé a často používané: těstoviny, rýže, mouka, konzervy, olej, koření, mražené, drogerie | 1× měsíčně, naplánovaný v kalendáři |
+| **Malý doplňkový** | Čerstvé: pečivo, mléko, ovoce, zelenina, maso, co dojde | 1–2× týdně |
+
+**Jak by to fungovalo v aplikaci:**
+- **Sdílený nákupní seznam**, na který může přidat kdokoli. Pravidlo:
+  **kdo dojí poslední kousek, přidá to na seznam** (malá odpovědnost, jedna
+  z těch dohod, které se dotahují).
+- **Spíž v aplikaci:** zásobu stačí hlídat jednoduše (zelená = máme, žlutá = dochází,
+  červená = došlo). Z červených a žlutých věcí se skládá další nákup.
+- **Měsíční jídelníček:** rodina se společně domluví, jaká jídla chce, a aplikace
+  z toho sestaví seznam surovin pro velký nákup (později i s recepty).
+  Co už je ve spíži, se odečte.
+- **Kalendář nákupů:** datum velkého nákupu a kdo kdy chodí na doplňkové.
+
+**Role pro děti (autonomie a zodpovědnost):**
+- **Šéfkuchař dne:** každé dítě má v týdnu „svůj“ den. Vybere jídlo
+  z domluvených, pomůže vařit nebo uvaří (zakázka s cenou).
+- **Správce nákupního seznamu / ředitel nákupu** – rotuje po týdnu nebo měsíci.
+  Hlídá, aby seznam byl aktuální, a řeší, co dokoupit.
+- **Doplňkový nákup jako zakázka:** dítě dostane seznam a rozpočet, nakoupí a vrátí
+  účtenku i drobné. Učí se ceny a rozpočet.
+- **Podíl na úspoře** (Baťovsky): když nákup vyjde levněji než plán a nic se
+  nezanedbá (kvalita, zdraví), část úspory si dítě nechá. ⚠️ Hlídat, aby
+  neměly motivaci šetřit na zdravé stravě.
+- Porovnávání cen (cena za kg/litr) je skrytá lekce finanční gramotnosti.
+
+**Návaznost na zbytek systému:**
+- Večeře je vlastně dohoda: **kdo vaří, kdo prostírá, kdo uklízí** – se stejnou
+  mechanikou jako výše („Dotažení dohody do konce“).
+- Na páteční poradě stačí 2 minuty: **co jíme příští týden?** a co chybí v nákupu.
+- Menší plýtvání: „den zbytků“ jako rodinná hra.
+
+**Praktické poznámky:**
+- Ověřit si podmínky nákupu v Makru (je potřeba karta, jak je to pro domácnost).
+- Zkusit nejdřív na **jednom měsíci** bez aplikace (sdílená poznámka v telefonu
+  nebo papír na lednici) a podle toho zjistit, co opravdu potřebujeme.
+
 ### Hravost (s mírou)
 - Odznaky za **dovednosti** (např. "Kuchař", "Pračka"), ne za pouhé přihlášení.
 - Série ("streak") opatrně – kdo ji přeruší, nesmí se cítit potrestán
@@ -146,6 +190,10 @@ spolehlivosti je dobré nechat dětem vždy aspoň jednu malou věc na starosti.
 - Čím se děti dnes nejvíc motivují (peníze, hry, čas s tebou, soutěž)?
 - Kdo má jaké zařízení? (Telefon, tablet, sdílený počítač, nástěnka?)
 - Má být aplikace jen pro rodinu, nebo časem i pro další rodiny?
+- Kolik nás je u stolu? Kdo dnes vaří a kdo nakupuje?
+- Kolik měsíčně utrácíte za jídlo (a jaký by měl být cíl)?
+- Jaká jídla se opakují nejčastěji (základ měsíčního jídelníčku)?
+- Mají děti rády vaření a umí něco uvařit samy?
 
 ## 6. Technická představa (jen hrubě, zatím nic nestavíme)
 
@@ -165,3 +213,7 @@ spolehlivosti je dobré nechat dětem vždy aspoň jednu malou věc na starosti.
   zapojit vánoční světýlka (stačí strčit kabel do zásuvky). Neudělaly ani jedno.
   Nejde o samotné věci, ale o to, aby **domluvená věc byla dotažená do konce**.
   → Rozpracováno v sekci 4 „Dotažení dohody do konce“.
+- **12. 12. – Rozvrh nákupů:** Domluvit se, co chceme jíst, jednou měsíčně velký
+  nákup (Makro; věci, ze kterých se hodně vaří a které vydrží) a mezitím menší
+  nákupy na doplnění zbytku.
+  → Rozpracováno v sekci 4 „Jídelníček a nákupy“.
