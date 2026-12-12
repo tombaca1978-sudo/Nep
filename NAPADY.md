@@ -175,38 +175,58 @@ Základní myšlenka: **domluvit se dopředu, co budeme jíst, a nakupovat chyt�
 - Zkusit nejdřív na **jednom měsíci** bez aplikace (sdílená poznámka v telefonu
   nebo papír na lednici) a podle toho zjistit, co opravdu potřebujeme.
 
-### Příspěvek do domácnosti – Sári (nápad z 12. 12.)
-Sári je naše dcera, bydlí vedle a jí u nás. Nápad: **vyčíslit, kolik to stojí
-navíc, a domluvit, jakou přidanou hodnotu na oplátku dodá** (zatím: vaření
-večeří a jednou týdně film).
+### Sára: vlastní bydlení a co za něj dává (nápad z 12. 12.)
+**Situace:** Sáře je 16. Bydlíme v domě, který postavila babička. V jedné části
+(2+1) bydlíme my (rodiče a Kristián). Vedle je vchod 1.1, byteček s vlastní
+kuchyní, koupelnou, pračkou a lednicí, kam se Sára před 2 lety přestěhovala.
+Jí u nás.
 
-**Jak to pojmout, aby to nebyla faktura, ale férová dohoda:**
-- **Transparentnost obou stran.** Čísla jsou na stole pro všechny, žádné
-  „ona nám dluží“. Aplikace jen ukazuje, kolik rodina dává a kolik dostává.
-- **Vyčíslení jednoduše:** měsíční výdaje na jídlo ÷ počet jedlíků (nebo
-  počet jídel) × jídla, která Sári u nás sní. Případně připočíst energie nebo
-  vodu, pokud se využívají. ⚠️ Čísla doplnit z reálných výdajů, žádné odhady.
-- **Přidaná hodnota se nepočítá jen v penězích:** vaření večeře šetří čas
-  rodičům a něco stojí v surovinách; filmový večer je společný čas, který
-  nemá cenu, ale má hodnotu. Obojí může být zapsáno ve „firmě“ jako zakázka.
-- **Dohoda, ne diktát:** Sári nabídne, co chce přispět, a rodina to schválí.
-  Co si navrhne sama, to dotáhne spíš než to, co jí někdo uloží.
-- **Zkušební období** (třeba měsíc) a pak krátké zhodnocení na páteční poradě:
-  funguje to? Je to fér? Co změnit?
+**Cíl:** aby si Sára **uvědomila, jaký má luxus**, a aby to nebylo zadarmo
+a samozřejmé, ale něco, co si zaslouží a čemu rozumí. Cílem není ji „zaplatit“,
+ale aby si bydlení vážila a brala ho jako důvěru.
+
+**Podmínky (navržené):**
+1. **Odečítá si energie** (elektřina, voda, plyn/teplo), které v bytečku spotřebuje.
+   Sama čte podružné měřiče a vidí, kolik její spotřeba stojí.
+2. **Vaří** (večeře; upřesnit pro koho a kolikrát týdně).
+3. **Jednou týdně připraví „kino“** pro rodinu i pro babičku a dědu, když budou chtít.
+   Tohle bude **podmínka** celého uspořádání.
+
+**Jak to pojmout, aby to byla férová dohoda, ne faktura:**
+- **Výkaz hodnoty (jen pro uvědomění):** přehled, co Sára dostává
+  (kolik by stálo podobné bydlení v pronájmu, energie, jídlo, pračka, internet)
+  a co dává (vaření, kino, spotřeba z vlastních podružných měřičů). Čísla se doplní
+  z reality, ne z odhadu. Samotný pohled na čísla je často silnější než povídání.
+- **Energie jako učení:** Sára čte měřiče (třeba týdně nebo měsíčně), aplikace
+  spočítá cenu podle tarifu a ukáže trend. **Rozhodnout:** hradí si energie sama
+  (z kapesného nebo vlastního příjmu), nebo jen vidí čísla a „odpracuje“ je?
+- **Dohoda, ne diktát:** podmínky si s ní projdeme a ona může navrhnout změny
+  (kdy kino, co vařit, jak často). Co si pomůže vymyslet sama, to dotáhne víc.
+- **Zkušební období** (třeba 3 měsíce) a pak krátké zhodnocení na páteční poradě:
+  je to fér? Co zlepšit?
+- **Důvěra jako měna:** pokud dohody dotahuje, přibývá jí svobody. Pokud ne,
+  ne trest, jen se nezvyšuje důvěra (viz „Dotažení dohody do konce“).
+- **Pozor na tón.** Je jí 16 a bydlí vedle, ne daleko. Ať je to dohoda mezi
+  členy rodiny, ne vztah pronajímatele a nájemníka. Dá se použít i „firma“ jako
+  obrazné rámcování, ale s respektem.
 
 **Jak to zapadá do systému:**
 - Vaření večeří = „šéfkuchařka dne“ (viz Jídelníček a nákupy) včetně kontrolního
-  seznamu, kdo prostírá a kdo uklízí.
-- Film jednou týdně = pravidelný **rodinný rituál**, který může být součástí
-  páteční porady nebo jejím zakončením. Rotuje, kdo vybírá film.
-- Sári má v aplikaci stejnou „kartu“ jako ostatní. Platí pro ni stejná pravidla
-  o dotahování dohod i o důvěře.
-- Pokud se osvědčí, může Sári sloužit i jako **vzor pro mladší sourozence**
-  (pokud nějací jsou): „jak funguje dospělý v rodinné firmě“.
+  seznamu kdo prostírá a kdo uklízí.
+- Filmový večer = pravidelný **rodinný rituál napříč generacemi**. Rotuje, kdo
+  vybírá film. Babička a děda mají otevřené pozvání.
+- **Vlastní byteček má svůj „inventář“** (toaletní papír, čisticí prostředky,
+  jídlo) se stejnými pravidly jako zbytek domu (viz Zásoby domácnosti).
+- Sára má v aplikaci stejnou „kartu“ jako ostatní a platí pro ni stejná pravidla.
+- **Příběh domu:** babička postavila dům. To je ideální příběh týdne vedle Bati
+  (kdo to stavěl, proč, jak to šlo). Babička a děda mohou být zdrojem rodinných
+  příběhů a moudra. Posiluje to vztah k tomu, „odkud ten luxus je“.
+- Později Sára může sloužit jako **vzor pro Kristiána**: jak funguje samostatnější
+  člen rodiny, který si zaslouží víc volnosti.
 
-**Co ještě upřesnit:** kolik je Sári let, co dnes dělá (škola/práce), kolikrát
-týdně u nás jí, co přesně myslíš tím filmem (společný filmový večer, nebo
-vybírá a pouští film pro všechny?).
+**Co ještě upřesnit:** pro koho a kolikrát týdně vaří, jestli si energie platí,
+co přesně „kino“ znamená (film, popcorn, promítání?), co má dělat, když
+se jí nechce, a co dělá (škola, brigáda).
 
 ### Zásoby domácnosti – „co opravdu máme doma“ (nápad z 12. 12.)
 Aplikace ví, co je doma (jídlo i další věci jako toaletní papír, prací prášek,
@@ -291,10 +311,11 @@ Zkusit měsíc a zjistit, co opravdu stačí.
   nákup (Makro; věci, ze kterých se hodně vaří a které vydrží) a mezitím menší
   nákupy na doplnění zbytku.
   → Rozpracováno v sekci 4 „Jídelníček a nákupy“.
-- **12. 12. – Sári (dcera, bydlí vedle, jí u nás):** vyčíslíme, kolik to stojí
-  navíc, a ona bude dodávat přidanou hodnotu: vaření večeří a jednou týdně
-  film.
-  → Rozpracováno v sekci 4 „Příspěvek do domácnosti – Sári“.
+- **12. 12. – Sára (16, bydlí vedle v bytečku 1.1, jí u nás):** vyčíslíme, kolik
+  to stojí navíc, a ona bude dodávat přidanou hodnotu. Podmínky: odečítá si
+  energie, vaří a jednou týdně připraví kino pro rodinu i babičku s dědou.
+  Chci, aby si uvědomila, jaký má luxus.
+  → Rozpracováno v sekci 4 „Sára: vlastní bydlení a co za něj dává“.
 - **12. 12. – Zásoby doma:** Super nápad mít aplikaci na to, co je doma za jídlo.
   Vytvoří se seznam a z něj se bude brát i přidávat. Stejně tak i ostatní věci
   jako toaletní papír atd.
